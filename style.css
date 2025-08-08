@@ -1,0 +1,54 @@
+h1 {
+    color: whitesmoke;
+    text-align: center;
+}
+
+img {
+    height: 100px;
+    width: 200px;
+
+
+}
+
+
+.grid-img {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    grid-template-areas:
+        "navbar navbar"
+        "sidebar main"
+        "sidebar footer";
+}
+
+nav {
+    grid-area: navbar;
+    background-color: aqua;
+
+}
+
+main {
+    grid-area: main;
+    background-color: black;
+    color: wheat;
+}
+
+aside {
+    grid-area: sidebar;
+    background-color: darkgreen;
+}
+
+footer {
+    grid-area: footer;
+}
+
+
+body {
+    background-color: rgb(204, 195, 195);
+}
